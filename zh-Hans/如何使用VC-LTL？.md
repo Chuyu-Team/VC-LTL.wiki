@@ -24,4 +24,4 @@ VC-LTL的配置以及使用并不复杂，我事先已经将设置都集成在�
 ### 1.2.1 添加Shared.props属性表
 过程也容易，将 `VC-LTL\Shared.props` 复制到你的工程中，并且添加即可。如下图所示：
 
-![AddShared](./images/AddShared.png)
+![AddShared](./image/AddShared.png)
