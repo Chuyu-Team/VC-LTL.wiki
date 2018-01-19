@@ -39,3 +39,4 @@ VC-LTL的配置以及使用并不复杂，我事先已经将设置都集成在�
 ## 1.3. 编译程序（仅Release）
 现在是不是体积就小了很多。如果你编译不通过，咋们可以一起研究研究，共同改进VC-LTL。
 
+![AppBuildByVC-LTL](https://raw.githubusercontent.com/wiki/Chuyu-Team/VC-LTL/image/AppWithLTL.png)
