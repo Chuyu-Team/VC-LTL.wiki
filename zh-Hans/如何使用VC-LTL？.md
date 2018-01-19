@@ -22,6 +22,19 @@ VC-LTL的配置以及使用并不复杂，我事先已经将设置都集成在�
 
 ## 1.2. 配置工程设置
 ### 1.2.1 添加Shared.props属性表
-过程也容易，将 `VC-LTL\Shared.props` 复制到你的工程中，并且添加即可。如下图所示：
+将属性表 `Shared.props` 复制到你的工程目录，你可以打开属性管理器（视图 - 属性管理器），然后Release配置上右键 `添加现有属性表` ，然后选择 `Shared.props` 即可。
 
+如下图所示：
 ![AddShared](https://raw.githubusercontent.com/wiki/Chuyu-Team/VC-LTL/zh-Hans/image/AddShared.png)
+
+### 1.2.2 配置工程属性（仅Release）
+* 常规 - 【Windows SDK版本】调整为【8.1/10.0.10240.0/10.0.15063.0/10.0.16299.0（推荐）】（从中选择任意SDK版本，但是尽量不要选择15063，因为在不久会删除15063 SDK 支持）
+* C/C++ - 代码生成 -【运行库】调整为【多线程DLL/MD】
+
+如下图所示：
+![ConfigurationProject](https://raw.githubusercontent.com/wiki/Chuyu-Team/VC-LTL/zh-Hans/image/ConfigurationProject.png)
+
+> 如果需要支持XP，请在平台工具集中，切换到Windows XP，或者修改 `Shared.props` 启用 `<SupportWinXP>true</SupportWinXP>` 即可。
+
+
+
