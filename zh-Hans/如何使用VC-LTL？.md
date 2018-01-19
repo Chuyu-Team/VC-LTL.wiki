@@ -36,5 +36,6 @@ VC-LTL的配置以及使用并不复杂，我事先已经将设置都集成在�
 
 > 如果需要支持XP，请在平台工具集中，切换到Windows XP，或者修改 `Shared.props` 启用 `<SupportWinXP>true</SupportWinXP>` 即可。
 
-
+## 1.3. 编译程序（仅Release）
+现在是不是体积就小了很多。如果你编译不通过，咋们可以一起研究研究，共同改进VC-LTL。
 
