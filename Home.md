@@ -5,6 +5,7 @@
 
 ### 4.1.1.Beta2 - Improved Support (Aug 8, 2020 16:00)
 * New Fea, add VS 14.27.29110 support.
+* Fix[Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
 
 
 ### 4.1.0.4 - Improved Support (Jul 1, 2020 16:00)
