@@ -3,6 +3,10 @@
 
 # Changes
 
+### 4.1.1.Beta3 - Improved Support (Sep 1, 2020 20:00)
+* Fix Bug, the 14.16.27023 Toolset is missing the `__scrt_get_dyn_tls_dtor_callback` symbol.
+
+
 ### 4.1.1.Beta2 - Improved Support (Aug 8, 2020 16:00)
 * New Fea, add VS 14.27.29110 support.
 * Fix[Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
