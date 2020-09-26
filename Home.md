@@ -2,6 +2,9 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### 4.1.1.Beta4 - Improved Support (Sep 26, 2020 21:00)
+* Fix [Bug 63](https://github.com/Chuyu-Team/VC-LTL/issues/63), missing `__guard_eh_cont_table`, `_guard_eh_cont_count`, `__std_init_once_complete`, `__std_init_once_begin_initialize` symbol (Thanks to BigBrother).
+
 
 ### 4.1.1.Beta3 - Improved Support (Sep 1, 2020 20:00)
 * Fix Bug, the 14.16.27023 Toolset is missing the `__scrt_get_dyn_tls_dtor_callback` symbol.
