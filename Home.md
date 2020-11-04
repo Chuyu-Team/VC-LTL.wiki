@@ -2,6 +2,10 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### 4.1.1.Beta5 - Improved Support (Oct 3, 2020 19:00)
+* Fix [Bug 65](https://github.com/Chuyu-Team/VC-LTL/issues/65), fputc may deadlock bug (Thanks to 亮剑).
+
+
 ### 4.1.1.Beta4 - Improved Support (Sep 26, 2020 21:00)
 * Fix [Bug 63](https://github.com/Chuyu-Team/VC-LTL/issues/63), missing `__guard_eh_cont_table`, `_guard_eh_cont_count`, `__std_init_once_complete`, `__std_init_once_begin_initialize` symbol (Thanks to BigBrother).
 
