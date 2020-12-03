@@ -2,6 +2,9 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### v4.1.1.Beta6 - Improve the experience
+* Fix [Bug 66](https://github.com/Chuyu-Team/VC-LTL/issues/66), missing export symbols for `_CRT_SATELLITE_1`, `_CRT_SATELLITE_2`, `_BUILDING_SATELLITE_CODECVT_IDS` in MD mode.
+
 ### 4.1.1.Beta5 - Improved Support (Oct 3, 2020 19:00)
 * Fix [Bug 65](https://github.com/Chuyu-Team/VC-LTL/issues/65), fputc may deadlock bug (Thanks to 亮剑).
 
