@@ -11,23 +11,23 @@
 * Fix [Bug 66](https://github.com/Chuyu-Team/VC-LTL/issues/66), missing export symbols for `_CRT_SATELLITE_1`, `_CRT_SATELLITE_2`, `_BUILDING_SATELLITE_CODECVT_IDS` in MD mode.
 
 
-### v4.1.1.Beta7 - Improve the experience (Dec 18, 2020 21:00)
+### v4.1.1-Beta7 - Improve the experience (Dec 18, 2020 21:00)
 * New Fea, add VS 14.28.29333 support.
 
 
-### v4.1.1.Beta6 - Improve the experience (Dec 3, 2020 18:00)
+### v4.1.1-Beta6 - Improve the experience (Dec 3, 2020 18:00)
 * Fix [Bug 66](https://github.com/Chuyu-Team/VC-LTL/issues/66), missing export symbols for `_CRT_SATELLITE_1`, `_CRT_SATELLITE_2`, `_BUILDING_SATELLITE_CODECVT_IDS` in MD mode.
 
 
-### 4.1.1.Beta5 - Improved Support (Oct 3, 2020 19:00)
+### 4.1.1-Beta5 - Improved Support (Oct 3, 2020 19:00)
 * Fix [Bug 65](https://github.com/Chuyu-Team/VC-LTL/issues/65), fputc may deadlock bug (Thanks to 亮剑).
 
 
-### 4.1.1.Beta4 - Improved Support (Sep 26, 2020 21:00)
+### 4.1.1-Beta4 - Improved Support (Sep 26, 2020 21:00)
 * Fix [Bug 63](https://github.com/Chuyu-Team/VC-LTL/issues/63), missing `__guard_eh_cont_table`, `_guard_eh_cont_count`, `__std_init_once_complete`, `__std_init_once_begin_initialize` symbol (Thanks to BigBrother).
 
 
-### 4.1.1.Beta3 - Improved Support (Sep 1, 2020 20:00)
+### 4.1.1-Beta3 - Improved Support (Sep 1, 2020 20:00)
 * Fix Bug, the 14.16.27023 Toolset is missing the `__scrt_get_dyn_tls_dtor_callback` symbol.
 
 
