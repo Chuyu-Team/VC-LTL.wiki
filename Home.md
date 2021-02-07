@@ -2,6 +2,15 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### v4.1.1 - Improve the experience (Feb 7, 2021 21:00)
+* New Fea, add VS 14.27.29110, 14.28.29333 support.
+* Fix [Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
+* Fix Bug, the 14.16.27023 Toolset is missing the `__scrt_get_dyn_tls_dtor_callback` symbol.
+* Fix [Bug 63](https://github.com/Chuyu-Team/VC-LTL/issues/63), missing `__guard_eh_cont_table`, `_guard_eh_cont_count`, `__std_init_once_complete`, `__std_init_once_begin_initialize` symbol (Thanks to BigBrother).
+* Fix [Bug 65](https://github.com/Chuyu-Team/VC-LTL/issues/65), fputc may deadlock bug (Thanks to 亮剑).
+* Fix [Bug 66](https://github.com/Chuyu-Team/VC-LTL/issues/66), missing export symbols for `_CRT_SATELLITE_1`, `_CRT_SATELLITE_2`, `_BUILDING_SATELLITE_CODECVT_IDS` in MD mode.
+
+
 ### v4.1.1.Beta7 - Improve the experience (Dec 18, 2020 21:00)
 * New Fea, add VS 14.28.29333 support.
 
@@ -24,7 +33,7 @@
 
 ### 4.1.1.Beta2 - Improved Support (Aug 8, 2020 16:00)
 * New Fea, add VS 14.27.29110 support.
-* Fix[Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
+* Fix [Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
 
 
 ### 4.1.0.4 - Improved Support (Jul 1, 2020 16:00)
