@@ -2,6 +2,18 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### v4.1.2-Beta2 - Improve the experience(May 24, 2021 20:30)
+* Fix [Bug 73](https://github.com/Chuyu-Team/VC-LTL/issues/73), solve the bug that the arm and arm64 platforms cannot find the _getpid symbol.
+
+
+### v4.1.2-Beta1 - Improve the experience(May 11, 2021 18:30)
+* New Fea, add 14.28.299103 support.
+* Fix [Bug 68](https://github.com/Chuyu-Team/VC-LTL/issues/68),  error LNK2005: printf has been defined in msvcrt_Platform.lib(msvcrt.dll).
+* Fix [Bug 69](https://github.com/Chuyu-Team/VC-LTL/issues/69), the symbol `scrt_get_dyn_tls_dtor_callback` cannot be found(14.11.25503).
+* Optimization:
+   - Remove `__crtCreateSymbolicLinkW` function.
+
+
 ### v4.1.1 - Improve the experience (Feb 7, 2021 21:00)
 * New Fea, add VS 14.27.29110, 14.28.29333 support.
 * Fix [Bug 62](https://github.com/Chuyu-Team/VC-LTL/issues/62), fix ms bug exit may cause deadlock.
