@@ -2,13 +2,31 @@
 * [简体中文](https://gitee.com/Chuyu-Team/VC-LTL/wikis/Home)
 
 # Changes
+### v4.1.3-Beta1 - Improve the experience(June 3, 2021 18:30)
+* New Fea, add 14.29.30037 support.
+* New [Fea 71](https://github.com/Chuyu-Team/VC-LTL/issues/71), MSBuild & cmd add multi-language support.
+
+
+### v4.1.2 - Improve the experience(May 24, 2021 20:30)
+* New Fea, add 14.28.299103 support.
+* Fix [Bug 68](https://github.com/Chuyu-Team/VC-LTL/issues/68), error LNK2005: printf has been defined in msvcrt_Platform.lib(msvcrt.dll).
+* Fix [Bug 69](https://github.com/Chuyu-Team/VC-LTL/issues/69), the symbol `scrt_get_dyn_tls_dtor_callback` cannot be found(14.11.25503).
+* Fix [Bug 73](https://github.com/Chuyu-Team/VC-LTL/issues/73), solve the bug that the arm and arm64 platforms cannot find the _getpid symbol.
+* Fix [Bug 74](https://github.com/Chuyu-Team/VC-LTL/issues/74), Visual Studio 16.10.0 fails to compile.
+* Optimization:
+   - Remove `__crtCreateSymbolicLinkW` function.
+
+### v4.1.2-Beta3 - Improve the experience(May 27, 2021 20:30)
+* Fix [Bug 74](https://github.com/Chuyu-Team/VC-LTL/issues/74), Visual Studio 16.10.0 fails to compile if you use VC-LTL.
+
+
 ### v4.1.2-Beta2 - Improve the experience(May 24, 2021 20:30)
 * Fix [Bug 73](https://github.com/Chuyu-Team/VC-LTL/issues/73), solve the bug that the arm and arm64 platforms cannot find the _getpid symbol.
 
 
 ### v4.1.2-Beta1 - Improve the experience(May 11, 2021 18:30)
 * New Fea, add 14.28.299103 support.
-* Fix [Bug 68](https://github.com/Chuyu-Team/VC-LTL/issues/68),  error LNK2005: printf has been defined in msvcrt_Platform.lib(msvcrt.dll).
+* Fix [Bug 68](https://github.com/Chuyu-Team/VC-LTL/issues/68), error LNK2005: printf has been defined in msvcrt_Platform.lib(msvcrt.dll).
 * Fix [Bug 69](https://github.com/Chuyu-Team/VC-LTL/issues/69), the symbol `scrt_get_dyn_tls_dtor_callback` cannot be found(14.11.25503).
 * Optimization:
    - Remove `__crtCreateSymbolicLinkW` function.
