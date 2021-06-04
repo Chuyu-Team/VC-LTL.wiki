@@ -7,7 +7,7 @@
 * New [Fea 71](https://github.com/Chuyu-Team/VC-LTL/issues/71), MSBuild & cmd add multi-language support.
 
 
-### v4.1.2 - Improve the experience(May 24, 2021 20:30)
+### v4.1.2 - Improve the experience(June 3, 2021 18:30)
 * New Fea, add 14.28.299103 support.
 * Fix [Bug 68](https://github.com/Chuyu-Team/VC-LTL/issues/68), error LNK2005: printf has been defined in msvcrt_Platform.lib(msvcrt.dll).
 * Fix [Bug 69](https://github.com/Chuyu-Team/VC-LTL/issues/69), the symbol `scrt_get_dyn_tls_dtor_callback` cannot be found(14.11.25503).
